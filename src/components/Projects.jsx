@@ -15,6 +15,7 @@ import {
   FaJs,
   FaHtml5,
   FaCode,
+  FaLock,
 } from "react-icons/fa";
 import {
   SiTypescript,
@@ -32,13 +33,30 @@ import { Icon } from "@iconify/react";
 
 const PROJETOS = [
   {
+    titulo: "JARVIS – Controle por Voz & Agente Autônomo Multi-PC",
+    categoria: "saas",
+    badge: "IA & Automação",
+    descricao:
+      "Assistente pessoal autônomo (JARVIS) controlado por voz (wake-word), texto e imagem pelo celular ou desktop, executando tarefas diretamente em múltiplos PCs Windows via Google Antigravity Python SDK. Conta com respostas faladas (Gemini TTS), envio de prints, transferência de arquivos PC → celular, agendamentos automáticos, monitoramento de cota Gemini e login biométrico via WebAuthn Passkeys.",
+    tags: ["Next.js", "React", "TypeScript", "Python", "PostgreSQL", "Tailwind CSS", "Gemini AI", "API"],
+    link: "https://cvoiceagent.vercel.app",
+    isPrivateRepo: true,
+    destaque: true,
+    arquitetura: {
+      frontend: "Next.js 16 (PWA instalável), React 19, TypeScript, Tailwind CSS 4, Web Speech / Wake-Word e síntese de voz (TTS).",
+      backend: "Next.js API Routes + agente Windows em Python (Google Antigravity SDK) com execução contínua por thread_id e @google/genai.",
+      database: "Neon PostgreSQL armazenando comandos, filas multi-PC, schedules recorrentes, arquivos e telemetria de uso da GEMINI_API_KEY.",
+      destaque: "Biometria WebAuthn Passkeys (Face ID / Digital), JWT HttpOnly, transferência segura de arquivos e controle multimodal remoto.",
+    },
+  },
+  {
     titulo: "AcadGest – SaaS Multi-Tenant de Gestão Escolar (Enterprise-Grade)",
     categoria: "saas",
     badge: "SaaS & Educação",
     descricao:
       "Sistema SaaS corporativo Multi-Tenant para redes de ensino e colégios privados. Conta com isolamento rigoroso por escola via Prisma Extension (Row-Level Multi-Tenancy), White-Label dinâmico, emissão de Históricos Escolares e Declarações Oficiais em A4 (@media print), Diário de Classe tipo planilha e gestão financeira com PIX Copia-e-Cola e DRE.",
     tags: ["React 18", "TypeScript", "Fastify", "Node.js", "PostgreSQL", "Prisma ORM", "Tailwind CSS", "Multi-Tenant"],
-    github: "https://github.com/leonardobier/acadgest",
+    isPrivateRepo: true,
     destaque: true,
     arquitetura: {
       frontend: "React 18, Vite, TypeScript strict, Tailwind CSS, Radix UI (shadcn/ui), TanStack Query v5 e motor de impressão A4 (@media print).",
@@ -55,6 +73,7 @@ const PROJETOS = [
       "Plataforma SaaS multiempresa de automação e chatbot, desenvolvida em TypeScript e banco de dados PostgreSQL. O sistema possui layout responsivo e fluido, permitindo que diferentes empresas utilizem ambientes independentes. Conta com conexão via QR Code, gestão de contatos e criação de fluxos automáticos de mensagens personalizáveis, oferecendo atendimento via bot com transição inteligente para atendentes humanos.",
     tags: ["TypeScript", "Node.js", "PostgreSQL", "WhatsApp API", "SaaS", "Multi-tenant"],
     link: "https://nextflow.leenicorporation.com.br",
+    isPrivateRepo: true,
     destaque: true,
     arquitetura: {
       frontend: "Interface web responsiva em TypeScript / HTML5 / CSS3 com construtor de fluxos de atendimento e painel em tempo real.",
@@ -71,7 +90,7 @@ const PROJETOS = [
       "Plataforma inovadora de gestão financeira por assinatura (mensal/anual), projetada para dar ao usuário controle total sobre suas finanças com o apoio de Inteligência Artificial. Desenvolvido em TypeScript e PostgreSQL, conta com integração completa à API do Mercado Pago para gestão de assinaturas, oferecendo um ambiente seguro para projeções e organização de receitas, despesas e metas.",
     tags: ["TypeScript", "Node.js", "PostgreSQL", "Mercado Pago", "Inteligência Artificial", "API"],
     link: "https://nextfinances.leenicorporation.com.br",
-    github: "https://github.com/leonardobier/nextfinances",
+    isPrivateRepo: true,
     destaque: true,
     arquitetura: {
       frontend: "Dashboard financeiro responsivo em TypeScript / HTML5 / CSS3 com projeções visuais, metas e categorização.",
@@ -87,7 +106,7 @@ const PROJETOS = [
     descricao:
       "Sistema web completo de gerenciamento de reservas, datas e operações de salão de festas e eventos. Combina portal institucional de alta conversão para clientes, painel administrativo centralizado com motor de agendamento em tempo real que previne conflitos de datas no backend, e área do cliente para acompanhamento do evento.",
     tags: ["Next.js", "React", "TypeScript", "Prisma ORM", "PostgreSQL", "Tailwind CSS", "API"],
-    github: "https://github.com/leonardobier/nextparty",
+    isPrivateRepo: true,
     destaque: true,
     arquitetura: {
       frontend: "Next.js + React + TypeScript + Tailwind CSS entregando portal institucional rápido, galeria e área privativa do cliente.",
@@ -118,7 +137,7 @@ const PROJETOS = [
     descricao:
       "Sistema web corporativo para gestão de cantina escolar e controle setorial de estoque (bebidas, estufa de salgados, almoço diário, doces e açaí). Possui controle de precificação, gestão de produtos disponíveis e envio de alertas automáticos para itens com estoque baixo.",
     tags: ["React", "TypeScript", "Vite", "Tailwind CSS", "API", "Controle de Estoque"],
-    github: "https://github.com/leonardobier/cantina_cafa",
+    isPrivateRepo: true,
     arquitetura: {
       frontend: "React + TypeScript + Vite + Tailwind CSS com interface ágil por setores (geladeira, estufa, almoço, doces e açaí).",
       backend: "Endpoints API dedicados para autenticação, movimentação de estoque, precificação e status de disponibilidade.",
@@ -131,14 +150,14 @@ const PROJETOS = [
     categoria: "desktop",
     badge: "BI & Análise de Dados",
     descricao:
-      "Plataforma de inteligência e consolidação de dados corporativos integrada diretamente ao banco Unimestre. Realiza acompanhamento analítico e comparativo histórico de matrículas (2024-2027), gestão e relatórios de inadimplência financeira e módulo de auditoria de diários de classe e logs.",
-    tags: ["Python", "MySQL", "Excel Avançado", "Auditoria", "Data Analytics"],
-    github: "https://github.com/leonardobier/cafa_relatorios",
+      "Plataforma de inteligência e consolidação de dados corporativos integrada ao banco Unimestre, Neon PostgreSQL e API ClipEscola (somente leitura). Realiza acompanhamento de matrículas (2023–2027), painel de inadimplência com drill-down, Dossiê 360º do Aluno, módulo financeiro ClipPag e auditoria de diários de classe e logs.",
+    tags: ["C#", ".NET", "MySQL", "PostgreSQL", "API", "Data Analytics"],
+    isPrivateRepo: true,
     arquitetura: {
-      frontend: "Dashboards gerenciais e exportadores estruturados para análise executiva e planilhas gerenciais.",
-      backend: "Scripts e rotinas de extração/auditoria em Python para cruzamento histórico de matrículas, inadimplência e logs.",
-      database: "Conexão direta de leitura analítica ao banco relacional MySQL do sistema educacional Unimestre.",
-      destaque: "Auditoria automatizada de diários de classe e comparativos plurianuais (2024–2027) apoiando decisões da diretoria.",
+      frontend: "Interface Windows Forms (.NET) de alta produtividade com gráficos clicáveis, drill-down e exportação Excel/PDF.",
+      backend: "C# (.NET) integrando consultas SQL ao Unimestre, sincronização global via Neon PostgreSQL e cliente GET somente leitura ClipEscola.",
+      database: "MySQL (Unimestre) + Neon PostgreSQL (cafa_configuracoes) com armazenamento seguro de chaves e metas.",
+      destaque: "Dossiê 360º unificado, auditoria de alterações em notas do diário de classe e integração financeira read-only ClipPag.",
     },
   },
   {
@@ -148,6 +167,7 @@ const PROJETOS = [
     descricao:
       "Sistema desktop construído em C# para o Colégio CAFA, focado em otimizar e gerenciar o período de renovações e novas matrículas. Realiza consultas e cruzamentos avançados diretamente no banco de dados MySQL do sistema educacional, com filtros dinâmicos e relatórios estratégicos para a produtividade da secretaria escolar.",
     tags: ["C#", ".NET", "MySQL", "Desktop", "Gestão Escolar"],
+    isPrivateRepo: true,
     arquitetura: {
       frontend: "Interface desktop nativa em C# / .NET (Windows Forms) desenhada para agilidade operacional da secretaria.",
       backend: "Camada de negócios em C# executando filtros dinâmicos, consolidação de metas e exportação de listagens.",
@@ -162,7 +182,7 @@ const PROJETOS = [
     descricao:
       "Jogo e simulador 3D de Modo Carreira de atleta de futebol desenvolvido em TypeScript com Three.js e empacotado para Desktop com Electron. Apresenta partidas 11v11, mundo aberto, estádios detalhados, sistema de decisões táticas, cutscenes e evolução de atributos do jogador.",
     tags: ["TypeScript", "Three.js", "Electron", "Vite", "3D Graphics"],
-    github: "https://github.com/leonardobier/nextcarrer",
+    isPrivateRepo: true,
     arquitetura: {
       frontend: "Motor 3D em Three.js + TypeScript + Vite renderizando estádios, física de partida 11v11, mundo aberto e HUD.",
       backend: "Lógica de simulação de carreira, progressão de atributos, IA de campo e empacotamento nativo com Electron.",
@@ -177,7 +197,7 @@ const PROJETOS = [
     descricao:
       "Sistema web desenvolvido para o gerenciamento de pontuação de alunos em grandes eventos institucionais, como a Feira do Empreendedorismo. Desenvolvido com PHP, MySQL e JavaScript, oferece interface intuitiva para inserção rápida de dados pelos avaliadores, apuração de pontos das equipes em tempo real e geração automática de rankings.",
     tags: ["PHP", "MySQL", "JavaScript", "HTML5", "CSS3", "Tempo Real"],
-    github: "https://github.com/leonardobier/CAFA-Emp",
+    isPrivateRepo: true,
     arquitetura: {
       frontend: "HTML5, CSS3 e JavaScript otimizado para dispositivos móveis dos professores avaliadores em campo.",
       backend: "PHP estruturado processando lançamentos simultâneos de notas, regras de pontuação e validação por perfil.",
@@ -192,7 +212,7 @@ const PROJETOS = [
     descricao:
       "Plataforma web completa para gestão acadêmica, financeira e operacional. Centraliza matrículas, turmas, controle de mensalidades e organização de eventos com venda de ingressos e reserva de assentos. Inclui Portal do Responsável interativo para consulta financeira e quitação online.",
     tags: ["PHP", "MySQL", "JavaScript", "HTML5", "CSS3", "C#", "Portal do Cliente"],
-    github: "https://github.com/leonardobier/studioingridsoutinho",
+    isPrivateRepo: true,
     arquitetura: {
       frontend: "HTML5, CSS3 e JavaScript com mapa interativo de assentos para espetáculos e Portal do Responsável.",
       backend: "PHP para gestão acadêmica/financeira, emissão de documentos e controle de pagamentos (evoluído de C# Desktop).",
@@ -207,7 +227,7 @@ const PROJETOS = [
     descricao:
       "Sistema de gerenciamento de competições escolares esportivas e pedagógicas. Múltiplos níveis de permissão (admin, secretaria, professor e aluno), registro de resultados de partidas, quadros de medalhas dinâmicos e controle de almoxarifado esportivo.",
     tags: ["PHP", "MySQL", "JavaScript", "HTML5", "CSS3", "C#"],
-    github: "https://github.com/leonardobier/jpiesportes_web",
+    isPrivateRepo: true,
     arquitetura: {
       frontend: "HTML5, CSS3 e JavaScript responsivo exibindo quadros de medalhas, tabelas e chaves de modalidades.",
       backend: "PHP com autenticação multinível (admin, secretaria, professor e aluno), evoluído originalmente de C# Desktop.",
@@ -222,7 +242,7 @@ const PROJETOS = [
     descricao:
       "Portal corporativo oficial da Leeni Corporation apresentando seu portfólio de softwares, ferramentas de captação de clientes (LeadHunter), CRM interno integrado e canal de contato comercial para contratações B2B.",
     tags: ["PHP", "MySQL", "JavaScript", "HTML5", "CSS3", "CRM"],
-    github: "https://github.com/leonardobier/site_leenicorporation",
+    isPrivateRepo: true,
     arquitetura: {
       frontend: "Portal institucional e painel CRM em HTML5, CSS3 e JavaScript focado em conversão B2B.",
       backend: "PHP gerenciando módulos LeadHunter, funil de atendimento comercial e formulários corporativos.",
@@ -252,7 +272,7 @@ const PROJETOS = [
     descricao:
       "Gerenciamento de infraestrutura, hospedagem e manutenção contínua do portal institucional do Colégio de Aplicação Ferreira de Almeida. Implementação de melhorias contínuas em usabilidade (UX/UI), segurança, responsividade e atualização de conteúdos.",
     tags: ["HTML5", "CSS3", "JavaScript", "UX/UI", "SEO"],
-    github: "https://github.com/leonardobier/site_colegiocafa",
+    isPrivateRepo: true,
     arquitetura: {
       frontend: "HTML5, CSS3 e JavaScript com foco em acessibilidade, performance de carregamento e layout responsivo.",
       backend: "Gerenciamento de hospedagem, certificados SSL, domínios e integração de formulários institucionais.",
@@ -265,22 +285,25 @@ const PROJETOS = [
 const TECH_ICON_MAP = [
   { match: "react", render: () => <FaReact style={{ color: "#61dafb" }} title="React" /> },
   { match: "next.js", render: () => <SiNextdotjs style={{ color: "#ffffff" }} title="Next.js" /> },
-  { match: "typescript", render: () => <SiTypescript style={{ color: "#3178c6" }} title="TypeScript" /> },
+  { match: "typescript", render: () => <SiTypescript style={{ color: "#60a5fa" }} title="TypeScript" /> },
   { match: "javascript", render: () => <FaJs style={{ color: "#f7df1e" }} title="JavaScript" /> },
   { match: "fastify", render: () => <Icon icon="simple-icons:fastify" style={{ color: "#ffffff" }} /> },
   { match: "node.js", render: () => <Icon icon="devicon:nodejs" /> },
-  { match: "postgresql", render: () => <SiPostgresql style={{ color: "#336791" }} title="PostgreSQL" /> },
-  { match: "mysql", render: () => <SiMysql style={{ color: "#00758f" }} title="MySQL" /> },
+  { match: "postgresql", render: () => <SiPostgresql style={{ color: "#60a5fa" }} title="PostgreSQL" /> },
+  { match: "mysql", render: () => <SiMysql style={{ color: "#38bdf8" }} title="MySQL" /> },
   { match: "prisma", render: () => <SiPrisma style={{ color: "#38bdf8" }} title="Prisma ORM" /> },
   { match: "tailwind", render: () => <SiTailwindcss style={{ color: "#38bdf8" }} title="Tailwind CSS" /> },
-  { match: "php", render: () => <SiPhp style={{ color: "#777bb4" }} title="PHP" /> },
+  { match: "php", render: () => <SiPhp style={{ color: "#a5b4fc" }} title="PHP" /> },
   { match: "c#", render: () => <Icon icon="devicon:csharp" /> },
-  { match: ".net", render: () => <SiDotnet style={{ color: "#512bd4" }} title=".NET" /> },
-  { match: "python", render: () => <FaPython style={{ color: "#3776ab" }} title="Python" /> },
+  { match: ".net", render: () => <SiDotnet style={{ color: "#a78bfa" }} title=".NET" /> },
+  { match: "python", render: () => <FaPython style={{ color: "#60a5fa" }} title="Python" /> },
   { match: "electron", render: () => <SiElectron style={{ color: "#9feaf9" }} title="Electron" /> },
   { match: "three.js", render: () => <Icon icon="devicon:threejs" style={{ color: "#ffffff" }} /> },
-  { match: "vite", render: () => <SiVite style={{ color: "#a855f7" }} title="Vite" /> },
-  { match: "html5", render: () => <FaHtml5 style={{ color: "#e34c26" }} title="HTML5" /> },
+  { match: "vite", render: () => <SiVite style={{ color: "#c084fc" }} title="Vite" /> },
+  { match: "gemini", render: () => <Icon icon="simple-icons:googlegemini" style={{ color: "#60a5fa" }} /> },
+  { match: "api", render: () => <Icon icon="mdi:api" style={{ color: "#38bdf8" }} /> },
+  { match: "html5", render: () => <FaHtml5 style={{ color: "#fb923c" }} title="HTML5" /> },
+  { match: "web app", render: () => <FaHtml5 style={{ color: "#fb923c" }} title="Web App" /> },
 ];
 
 function getProjectStackIcons(tags) {
@@ -306,7 +329,7 @@ function matchesSelectedTech(proj, selectedTech) {
   const query = selectedTech.toLowerCase();
 
   if (query === "git" || query === "github") {
-    return Boolean(proj.github);
+    return Boolean(proj.github || proj.isPrivateRepo);
   }
   if (query === "visual studio") {
     return (
@@ -386,7 +409,7 @@ function Projects({ selectedTech, onSelectTech }) {
           className="section-header"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0.05 }}
           transition={{ duration: 0.6 }}
         >
           <span className="section-eyebrow">Casos de Sucesso</span>
@@ -540,7 +563,12 @@ function Projects({ selectedTech, onSelectTech }) {
                             <FaGithub /> {!proj.link ? "Repositório" : "Código"}
                           </a>
                         )}
-                        {!proj.link && !proj.github && (
+                        {!proj.github && proj.isPrivateRepo && !proj.link && (
+                          <span className="project-private-badge" title="Repositório privado no GitHub">
+                            <FaLock /> Código Privado
+                          </span>
+                        )}
+                        {!proj.link && !proj.github && !proj.isPrivateRepo && (
                           <span className="project-internal-badge compact">
                             Corporativo
                           </span>
@@ -656,6 +684,11 @@ function Projects({ selectedTech, onSelectTech }) {
                   >
                     <FaGithub /> Ver Código no GitHub
                   </a>
+                )}
+                {!activeModalProject.github && activeModalProject.isPrivateRepo && (
+                  <span className="project-private-badge modal-badge">
+                    <FaLock /> Repositório Privado
+                  </span>
                 )}
               </div>
             </motion.div>

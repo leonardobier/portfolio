@@ -31,7 +31,7 @@ const allTechs = [
     icon: <FaReact className="tech-icon react" />,
     badge: "Frontend Core",
     filterTag: "React",
-    projectsCount: 3,
+    projectsCount: 4,
   },
   {
     name: "Next.js",
@@ -39,7 +39,7 @@ const allTechs = [
     icon: <SiNextdotjs className="tech-icon nextjs" />,
     badge: "SSR & Fullstack",
     filterTag: "Next.js",
-    projectsCount: 1,
+    projectsCount: 2,
   },
   {
     name: "TypeScript",
@@ -47,7 +47,7 @@ const allTechs = [
     icon: <SiTypescript className="tech-icon typescript" />,
     badge: "Tipagem & Escalabilidade",
     filterTag: "TypeScript",
-    projectsCount: 6,
+    projectsCount: 7,
   },
   {
     name: "JavaScript",
@@ -63,7 +63,7 @@ const allTechs = [
     icon: <SiTailwindcss className="tech-icon tailwind" />,
     badge: "Utility-First CSS",
     filterTag: "Tailwind CSS",
-    projectsCount: 3,
+    projectsCount: 4,
   },
   {
     name: "Three.js",
@@ -121,7 +121,7 @@ const allTechs = [
     icon: <Icon icon="devicon:csharp" className="tech-icon" style={{ fontSize: "2.8rem" }} />,
     badge: "Desktop & Backend",
     filterTag: "C#",
-    projectsCount: 3,
+    projectsCount: 4,
   },
   {
     name: ".NET",
@@ -129,7 +129,7 @@ const allTechs = [
     icon: <SiDotnet className="tech-icon dotnet" />,
     badge: "Framework Robusto",
     filterTag: ".NET",
-    projectsCount: 1,
+    projectsCount: 2,
   },
   {
     name: "PHP",
@@ -143,9 +143,9 @@ const allTechs = [
     name: "Python",
     category: "backend",
     icon: <FaPython className="tech-icon python" />,
-    badge: "Automação & BI",
+    badge: "Agentes IA & Automação",
     filterTag: "Python",
-    projectsCount: 1,
+    projectsCount: 2,
   },
   {
     name: "Prisma ORM",
@@ -161,7 +161,7 @@ const allTechs = [
     icon: <SiPostgresql className="tech-icon postgres" />,
     badge: "SaaS & Dados",
     filterTag: "PostgreSQL",
-    projectsCount: 4,
+    projectsCount: 6,
   },
   {
     name: "MySQL",
@@ -172,12 +172,20 @@ const allTechs = [
     projectsCount: 6,
   },
   {
+    name: "Gemini AI",
+    category: "backend",
+    icon: <Icon icon="simple-icons:googlegemini" className="tech-icon" style={{ fontSize: "2.6rem", color: "#60a5fa" }} />,
+    badge: "Agentes, TTS & Multimodal",
+    filterTag: "Gemini",
+    projectsCount: 2,
+  },
+  {
     name: "REST APIs & Webhooks",
     category: "backend",
     icon: <Icon icon="mdi:api" className="tech-icon" style={{ fontSize: "2.8rem", color: "#38bdf8" }} />,
     badge: "Mercado Pago & WhatsApp",
     filterTag: "API",
-    projectsCount: 5,
+    projectsCount: 7,
   },
 
   // Ferramentas & Desktop

@@ -33,9 +33,9 @@ function Sobre() {
     },
     {
       icon: <FaCogs />,
-      titulo: "Automação, Inteligência de Dados & Finanças",
-      descricao: "Integração com gateways financeiros, chatbots para WhatsApp e ferramentas de BI e auditoria conectadas ao Unimestre.",
-      stacks: ["WhatsApp API", "Mercado Pago / PIX", "Webhooks", "Python", "BI & Auditoria Unimestre"],
+      titulo: "Automação, Agentes de IA & Finanças",
+      descricao: "Agentes autônomos com voz e visão (Gemini AI), chatbots de WhatsApp, gateways financeiros e ferramentas de BI integradas.",
+      stacks: ["Gemini AI", "Google Antigravity SDK", "WhatsApp API", "Mercado Pago / PIX", "Webhooks", "Python"],
     },
   ];
 

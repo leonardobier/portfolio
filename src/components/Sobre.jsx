@@ -46,7 +46,7 @@ function Sobre() {
           className="section-header"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0.05 }}
           transition={{ duration: 0.6 }}
         >
           <span className="section-eyebrow">Quem Sou</span>
@@ -60,7 +60,7 @@ function Sobre() {
             className="sobre-profile-card"
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             transition={{ duration: 0.7 }}
           >
             <div className="profile-image-wrapper">
@@ -105,7 +105,7 @@ function Sobre() {
             className="sobre-content"
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             transition={{ duration: 0.7 }}
           >
             <div className="sobre-bio-card">
@@ -142,7 +142,7 @@ function Sobre() {
           className="engineering-pillars"
           initial={{ opacity: 0, y: 25 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0.05 }}
           transition={{ duration: 0.6, delay: 0.2 }}
         >
           <div className="pillars-header">

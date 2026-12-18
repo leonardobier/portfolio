@@ -55,7 +55,7 @@ function Contact() {
           className="section-header"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0.05 }}
           transition={{ duration: 0.6 }}
         >
           <span className="section-eyebrow">Conecte-se Comigo</span>
@@ -72,7 +72,7 @@ function Contact() {
             className="contact-info-card"
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             transition={{ duration: 0.6 }}
           >
             <h3>Vamos criar algo incrível juntos?</h3>
@@ -141,7 +141,7 @@ function Contact() {
             className="contact-form-card"
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             transition={{ duration: 0.6 }}
           >
             <form ref={form} onSubmit={sendEmail} className="contact-form">

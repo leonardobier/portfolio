@@ -228,6 +228,7 @@ body {
   font-weight: 600;
   padding: 0.45rem 0.95rem;
   border-radius: var(--radius-full);
+  white-space: nowrap;
   transition: all var(--transition-fast);
 }
 
@@ -294,8 +295,31 @@ body {
   padding: 0.4rem;
 }
 
+/* Compactar navbar em telas 960px–1140px para evitar quebra de linha */
+@media (max-width: 1140px) {
+  .header,
+  .header.scrolled {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .nav {
+    gap: 0.25rem;
+    padding: 0.3rem 0.4rem;
+  }
+
+  .nav-link {
+    font-size: 0.82rem;
+    padding: 0.4rem 0.7rem;
+  }
+
+  .header-right {
+    gap: 0.75rem;
+  }
+}
+
 /* Mobile Nav Drawer */
-@media (max-width: 900px) {
+@media (max-width: 960px) {
   .nav {
     position: fixed;
     top: 70px;

@@ -121,7 +121,7 @@ const PROJETOS = [
     badge: "Suporte & Gestão",
     descricao:
       "Plataforma web corporativa de helpdesk criada para organizar e centralizar solicitações de suporte de TI. Conta com autenticação refinada por níveis de acesso (administradores, solicitantes e atendentes). Cada chamado recebe um identificador único, facilitando o acompanhamento do ciclo de atendimento desde a abertura até a resolução.",
-    tags: ["Web App", "Gestão de TI", "Helpdesk", "Autenticação", "API", "Workflow"],
+    tags: ["Web App", "Lovable", "Gestão de TI", "Helpdesk", "Autenticação", "API", "Workflow"],
     link: "https://nexthelp.lovable.app",
     arquitetura: {
       frontend: "Aplicação web responsiva com HTML5, CSS3 e painéis segmentados por perfil de usuário (solicitante, atendente e admin).",
@@ -257,6 +257,7 @@ const PROJETOS = [
     descricao:
       "Aplicação web voltada para conscientização, mapeamento georreferenciado e monitoramento de riscos patrimoniais e urbanos, facilitando a identificação visual de pontos de atenção e incidentes em mapa interativo.",
     tags: ["JavaScript", "HTML5", "CSS3", "Web App", "Geolocalização"],
+    link: "https://noriskapp.vercel.app",
     github: "https://github.com/leonardobier/noriskapp",
     arquitetura: {
       frontend: "HTML5, CSS3 e JavaScript com visualização interativa em mapa para sinalização de zonas de atenção.",
@@ -426,7 +427,12 @@ function Projects({ selectedTech, onSelectTech }) {
             <button
               key={opt.id}
               className={`project-filter-btn ${filter === opt.id ? "active" : ""}`}
-              onClick={() => setFilter(opt.id)}
+              onClick={() => {
+                if (opt.id === "all" && filter === "all" && selectedTech) {
+                  onSelectTech?.(null);
+                }
+                setFilter(opt.id);
+              }}
             >
               {opt.label}
             </button>

@@ -145,7 +145,7 @@ const allTechs = [
     icon: <FaPython className="tech-icon python" />,
     badge: "Agentes IA & Automação",
     filterTag: "Python",
-    projectsCount: 2,
+    projectsCount: 1,
   },
   {
     name: "Prisma ORM",
@@ -177,7 +177,7 @@ const allTechs = [
     icon: <Icon icon="simple-icons:googlegemini" className="tech-icon" style={{ fontSize: "2.6rem", color: "#60a5fa" }} />,
     badge: "Agentes, TTS & Multimodal",
     filterTag: "Gemini",
-    projectsCount: 2,
+    projectsCount: 1,
   },
   {
     name: "REST APIs & Webhooks",
@@ -185,10 +185,18 @@ const allTechs = [
     icon: <Icon icon="mdi:api" className="tech-icon" style={{ fontSize: "2.8rem", color: "#38bdf8" }} />,
     badge: "Mercado Pago & WhatsApp",
     filterTag: "API",
-    projectsCount: 7,
+    projectsCount: 8,
   },
 
   // Ferramentas & Desktop
+  {
+    name: "Antigravity IDE",
+    category: "tools",
+    icon: <Icon icon="mdi:rocket-launch" className="tech-icon" style={{ fontSize: "2.6rem", color: "#38bdf8" }} />,
+    badge: "IDE Principal & SDK",
+    filterTag: "Antigravity",
+    projectsCount: 1,
+  },
   {
     name: "Electron",
     category: "tools",
@@ -198,12 +206,20 @@ const allTechs = [
     projectsCount: 1,
   },
   {
+    name: "Lovable",
+    category: "tools",
+    icon: <Icon icon="mdi:heart-flash" className="tech-icon" style={{ fontSize: "2.6rem", color: "#f472b6" }} />,
+    badge: "Prototipagem Rápida",
+    filterTag: "Lovable",
+    projectsCount: 1,
+  },
+  {
     name: "Git",
     category: "tools",
     icon: <FaGitAlt className="tech-icon git" />,
     badge: "Versionamento",
     filterTag: "Git",
-    projectsCount: 12,
+    projectsCount: 15,
   },
   {
     name: "GitHub",
@@ -211,15 +227,15 @@ const allTechs = [
     icon: <SiGithub className="tech-icon github" />,
     badge: "CI/CD & Repos",
     filterTag: "GitHub",
-    projectsCount: 12,
+    projectsCount: 15,
   },
   {
     name: "VS Code",
     category: "tools",
     icon: <Icon icon="devicon:vscode" className="tech-icon" style={{ fontSize: "2.8rem" }} />,
-    badge: "Ambiente Principal",
+    badge: "Editor & Extensões",
     filterTag: "VS Code",
-    projectsCount: 13,
+    projectsCount: 14,
   },
   {
     name: "Visual Studio",
@@ -227,7 +243,7 @@ const allTechs = [
     icon: <Icon icon="devicon:visualstudio" className="tech-icon" style={{ fontSize: "2.8rem" }} />,
     badge: "Dev C# / Desktop",
     filterTag: "Visual Studio",
-    projectsCount: 3,
+    projectsCount: 4,
   },
 ];
 
